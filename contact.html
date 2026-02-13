@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | World of Origami</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="all-css/contact.css">
+</head>
+<body id="body">
+
+<!-- ================= NAVBAR ================= -->
+
+  <header>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" style="position:relative; z-index:100;">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo-img/logo-3.png" alt="logo-2" width="30" height="30" class="d-inline-block align-text-top"> ORIGAMI
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <!-- Nav Links -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+                <div class="dropdown">
+                  <button class="btn btn-warning dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                    Categories
+                  </button>
+                  <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                    <li><a class="dropdown-item" href="../origami/10-categries/Animals.html">Origami Animals</a></li>
+                    <li><a class="dropdown-item" href="../origami/10-categries/birds.html">Origami Birds</a></li>
+                    <li><a class="dropdown-item" href="../origami/10-categries/stars.html">Origami Stars</a></li>
+                    <li><a class="dropdown-item" href="../origami/10-categries/heart.html">Origami Heart</a></li>
+                    <li><a class="dropdown-item" href="../origami/10-categries/flowers.html">Origami Flowers</a></li>
+                    <li><a class="dropdown-item" href="../origami/10-categries/boxes.html">Origami Boxes</a></li>
+                    <li><a class="dropdown-item" href="../origami/10-categries/geomatric.html">Origami Geometric</a></li>
+                    <li><a class="dropdown-item" href="../origami/10-categries/toys.html">Origami Toys</a></li>
+                    <li><a class="dropdown-item" href="../origami/10-categries/nature.html">Origami Nature</a></li>
+                  </ul>
+                </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    
+
+</header>
+
+
+<!-- ================= BANNER IMAGE ================= -->
+<!-- ===== BANNER IMAGE (HTML ONLY) ===== -->
+<section style="position:relative; width:100%; height:300px; overflow:hidden;">
+  
+  <!-- Banner Image -->
+  <img 
+    src="../origami/10-categries/all-hd-img/contact2.jpg" 
+    alt="Contact Banner"
+    style="width:100%; height:100%; object-fit:cover; position:relative; z-index:1;" 
+  >
+
+  <!-- Overlay -->
+  <div style="
+    position:absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background:rgba(0,0,0,0.55);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    z-index:2;
+  ">
+    <div>
+      <h1 style="font-size:3rem; font-weight:bold;">Contact Us</h1>
+      <p style="font-size:1.2rem;">We’d love to hear from you</p>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- ================= CONTACT ================= -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- FORM -->
+      <div class="col-md-7">
+        <div class="card shadow">
+          <div class="card-body">
+            <h4>Send Message</h4>
+
+            <form id="contactForm">
+              <div class="mb-3">
+                <label>Name</label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  pattern="[A-Za-z\s]+" 
+                  title="Please enter letters only" 
+                  required
+                >
+              </div>
+              
+
+              <div class="mb-3">
+                <label>Email</label>
+                <input type="email" class="form-control" required>
+              </div>
+
+              <div class="mb-3">
+                <label>Message</label>
+                <textarea class="form-control" rows="4" required></textarea>
+              </div>
+
+              <button class="btn btn-warning">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- INFO -->
+  <!-- Contact Info -->
+      <div class="col-md-5">
+        <div class="card bg-dark text-light h-100">
+          <div class="card-body">
+            <h4 class="text-warning mb-4">Contact Information</h4>
+
+            <p><strong>Email:</strong><br> eproject908@gmail.com</p>
+            <p><strong>Phone:</strong><br> +92 131238090</p>
+            <p><strong>Location:</strong><br> Pakistan</p>
+
+            <hr class="border-secondary">
+
+            <p>
+              Feel free to contact us anytime.  
+              We are always happy to help origami lovers! 😊
+            </p>
+          </div>
+        </div>
+      </div>
+</section>
+
+<!-- ================= GOOGLE MAP ================= -->
+<section class="container mb-5">
+  <iframe 
+    src="https://www.google.com/maps?q=Pakistan&output=embed"
+    width="100%" height="300"
+    style="border:0;" allowfullscreen loading="lazy">
+  </iframe>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<!-- ================= FOOTER ================= -->
+<footer class="footer bg-dark text-light pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- BRAND INFO -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-warning">World of Origami</h5>
+        <p class="small">
+          Discover the beautiful art of origami.  
+          Learn, create and explore amazing paper folding designs.
+        </p>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-warning">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="about.html" class="footer-link">About</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+          <li><a href="gallery.html" class="footer-link">Gallery</a></li>
+        </ul>
+      </div>
+
+      <!-- CONTACT + DARK MODE BUTTON -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-warning">Contact</h5>
+        <p class="small mb-1">📧 eproject908@gmail.com</p>
+        <p class="small mb-1">📞 +92 131238090</p>
+        <p class="small">📍 Pakistan</p>
+
+        <!-- Dark Mode Toggle -->
+        <button id="themeToggle" class="mt-2">Dark Theme 🌙</button>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <!-- COPYRIGHT -->
+    <div class="text-center small mt-2">
+      © 2026 <span class="text-warning">World of Origami</span> |  
+      Designed by Huzaifa
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../origami/all-js/contact.js"></script>
+</body>
+</html>

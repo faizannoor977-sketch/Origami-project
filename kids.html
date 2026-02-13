@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origami For Kids</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../origami/all-css/kids.css">
+</head>
+<body>
+
+<div id="confetti-container"></div>
+
+<!-- NAVBAR (same as main site) -->
+<nav class="navbar navbar-expand-lg kidspro-navbar">
+  <div class="container">
+    
+    <!-- Logo / Brand -->
+    <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+      <span class="logo-circle">🧸</span>
+      <span class="ms-2">Origami Kids</span>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#kidsProNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse" id="kidsProNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html" target="_blank">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="gallery.html" target="_blank">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html" target="_blank">Contact</a>
+        </li>
+       
+
+        <!-- Button -->
+      <li class="nav-item">
+            <div class="dropdown">
+          <button class="btn btn-warning dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+            Categories
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item category" data-category="crane" href="kids.html">For Kids</a></li>
+            <li><a class="dropdown-item category" data-category="frog" href="elder.html">For Adults</a></li>
+             <li><a class="dropdown-item category" data-category="frog" href="video.html">Video Tutorials</a></li>
+              <li>
+              <a class="dropdown-item category" data-category="game" href="game.html">Game</a>
+            </li>
+          </ul>
+        </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="kids-hero text-center text-white">
+  <div class="container">
+    <h1>Origami For Kids 🎉</h1>
+    <p>Easy, Fun & Colorful Paper Folding</p>
+  </div>
+</section>
+
+
+<!-- VIDEO TUTORIALS FOR KIDS -->
+<section class="kids-video py-5">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold text-warning">Origami Video Tutorials 🎬</h2>
+      <p class="text-light">Watch & Learn Easy Origami Steps</p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Video 1 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="video-card">
+          <iframe 
+            src="videos/for-kids3.mp4"
+            title="Origami Crane"
+            allowfullscreen>
+          </iframe>
+          <h6>Flower 🌸</h6>
+        </div>
+      </div>
+
+      <!-- Video 2 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="video-card">
+          <iframe 
+            src="videos/for-kids2.mp4"
+            title="Origami Frog"
+            allowfullscreen>
+          </iframe>
+          <h6>Plane ✈️</h6>
+        </div>
+      </div>
+
+      <!-- Video 3 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="video-card">
+          <iframe 
+            src="videos/for-kids.mp4"
+            title="Origami Butterfly"
+            allowfullscreen>
+          </iframe>
+          <h6>Boat 🚤</h6>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- KIDS CARDS img -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="kids-card">
+          <img src="images/product-img/frog-1.webp" alt="">
+          <h5>Jumping Frog 🐸</h5>
+          <p>Fun origami that jumps!</p>
+          <span class="badge bg-success">Easy</span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="kids-card">
+          <img src="images/product-img/paper-crane.webp" alt="">
+          <h5>Paper Crane 🕊️</h5>
+          <p>Simple & beautiful bird</p>
+          <span class="badge bg-warning">Easy</span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="kids-card">
+          <img src="images/product-img/butterfly.webp" alt="">
+          <h5>Butterfly 🦋</h5>
+          <p>Colorful flying butterfly</p>
+          <span class="badge bg-info">Fun</span>
+        </div>
+      </div>
+
+         <!-- Card 4 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="kids-card">
+          <img src="images/product-img/kids3.jpg" alt="">
+          <h5>Flower 🌹</h5>
+          <p>Colorful Flower</p>
+          <span class="badge bg-info">Fun</span>
+        </div>
+      </div>
+
+     <!-- Card 2 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="kids-card">
+          <img src="images/product-img/for-kids2.avif" alt="">
+          <h5>Origami Plane ✈️</h5>
+          <p>Simple flying plane</p>
+          <span class="badge bg-warning">Easy</span>
+        </div>
+      </div>
+
+         <!-- Card 6 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="kids-card">
+          <img src="images/product-img/for-kids.avif" alt="">
+          <h5>Origami Boat 🚤</h5>
+          <p>Simple floating boat</p>
+          <span class="badge bg-success">Fun</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="kidspro-footer">
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- About -->
+      <div class="col-md-4">
+        <h5>Origami Kids</h5>
+        <p>
+          A fun and educational platform where kids learn origami
+          through videos, games and easy paper folding steps.
+        </p>
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-4">
+        <h5>Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Fun Icons -->
+      <div class="col-md-4">
+        <h5>Popular Models</h5>
+        <div class="footer-icons">
+          🐸 🕊️ 🦋 ⭐
+        </div>
+        <p class="small mt-2">Learn • Play • Create</p>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <p class="text-center small mb-0">
+      © 2026 World of Origami | Designed for Kids
+    </p>
+  </div>
+  
+  <div class="footer-particles"></div>
+</footer>
+
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="../origami/all-js/kids.js"></script>
+</body>
+</html>

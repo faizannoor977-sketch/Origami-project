@@ -1,0 +1,524 @@
+/* ======================
+   GLOBAL STYLES
+====================== */
+body {
+    background: #f8f9fa;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* =========================
+   NAVBAR STYLING
+========================= */
+.navbar {
+  background: #212529;      /* simple dark */
+  padding: 0.5rem 1rem;     /* ⭐ height control */
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: none;         /* old style */
+}
+
+/* Brand */
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #fff;
+  letter-spacing: 0;
+}
+
+/* Nav links */
+.nav-link {
+  color: #ddd;
+  font-weight: 400;
+  margin: 0 6px;
+  position: relative;   /* ⭐ MUST */
+  display: inline-block; /* ⭐ underline text width tak */
+}
+
+  
+  /* Hover underline animation */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;        /* text ke bilkul neeche */
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #ffc107, #000000, #ffc107);
+  transition: width 0.3s ease;
+}
+
+  .nav-link:hover::after {
+    width: 100%;
+  }
+  
+  /* Hover color & scale */
+  .nav-link:hover {
+    color: #ffc107;
+    transform: scale(1.05);
+  }
+  
+  /* Toggle Button for Mobile */
+  .navbar-toggler {
+    border: none;
+    outline: none;
+  }
+  
+  .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255, 255, 255, 0.7)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    transition: all 0.3s ease;
+  }
+  
+  /* Toggle hover */
+  .navbar-toggler:hover .navbar-toggler-icon {
+    transform: rotate(90deg);
+  }
+  
+  
+
+  
+  /* ======================
+     CARD STYLES
+  ====================== */
+  .image-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.5s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  }
+  
+  .image-card img {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+  }
+  
+  /* Hover Effects */
+  .image-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  }
+  
+  .image-card:hover img {
+    transform: scale(1.1) rotate(1deg);
+  }
+  
+  .card-body {
+    background: linear-gradient(180deg, #ffffff, #f7f7f7);
+  }
+  
+  /* Card Text */
+  .card-title {
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  
+  .card-text {
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+  }
+  
+  /* Card Button */
+  .card .btn {
+    transition: all 0.3s ease;
+  }
+  
+  .card .btn:hover {
+    background: #000;
+    color: #ffc107;
+    transform: scale(1.05);
+  }
+  
+  
+  
+  /* ======================
+     ANIMATIONS
+  ====================== */
+  @keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  @keyframes fadeDown {
+    from {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+
+
+
+
+  .image-card {
+    border: none;
+    overflow: hidden;
+    transition: all 0.4s ease;
+  }
+  
+  .image-card img {
+    transition: transform 0.4s ease;
+  }
+  
+  /* Hover Effect */
+  .image-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(255, 193, 7, 0.6);
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb,);
+  }
+  
+  .image-card:hover img {
+    transform: scale(1.1);
+  }
+  
+  .image-card:hover .card-body {
+    color: #000;
+  }
+
+
+
+
+  /* ===== CATEGORY BANNER ===== */
+.category-banner {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+
+.category-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Text Overlay */
+.banner-text {
+  position: absolute;
+  bottom: 40px;          /* 👈 bottom-left feel */
+  left: 50px;
+  color: black;
+  max-width: 600px;
+}
+
+.banner-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.banner-text p {
+  font-size: 1.1rem;
+  color: black;
+  opacity: 0.9;
+}
+
+
+
+  @media (max-width: 768px) {
+  .category-banner {
+    height: 300px;
+  }
+
+  .banner-text {
+    left: 20px;
+    bottom: 20px;
+  }
+
+  .banner-text h1 {
+    font-size: 2rem;
+  }
+
+  .banner-text p {
+    font-size: 0.95rem;
+  }
+}
+
+  
+
+/* 🌙 DARK MODE */
+body.dark-mode {
+  background: #121212;
+  color: #eaeaea;
+}
+
+body.dark-mode .navbar {
+  background: #000 !important;
+}
+
+body.dark-mode .card {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+body.dark-mode .card-body {
+  background: linear-gradient(180deg, #1e1e1e, #121212);
+}
+
+body.dark-mode footer {
+  background: #000;
+}
+
+
+
+
+
+
+/* 🌙 DARK MODE FOOTER TEXT */
+
+body.dark-mode footer h5 {
+  color: #ffc107;
+}
+
+body.dark-mode footer p {
+  color: #bdbdbd;
+}
+
+body.dark-mode footer a {
+  color: #bdbdbd;
+}
+
+body.dark-mode footer a:hover {
+  color: yellow;
+}
+
+body.dark-mode footer small {
+  color: #888;
+}
+
+
+footer * {
+  transition: color 0.3s ease;
+}
+
+
+    #logo-img{
+      height: 40px;
+      width: auto;
+      margin-right: 10px;
+    }
+
+
+
+
+
+
+
+
+
+
+  /* =========================
+   PREMIUM FOOTER UPGRADE
+========================= */
+
+footer {
+  background: linear-gradient(180deg, #0d0d0d, #111);
+  color: #ccc;
+  font-size: 0.95rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Top glow line */
+footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #ffc107, transparent);
+}
+
+/* Headings */
+footer h5 {
+  color: #fff;
+  margin-bottom: 18px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+/* Paragraph text */
+footer p {
+  color: #bfbfbf;
+  line-height: 1.7;
+}
+
+/* Links */
+footer ul li {
+  margin-bottom: 10px;
+}
+
+footer ul li a {
+  color: #bfbfbf;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Underline animation */
+footer ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #ffc107;
+  transition: width 0.3s ease;
+}
+
+footer ul li a:hover {
+  color: #ffc107;
+}
+
+footer ul li a:hover::after {
+  width: 100%;
+}
+
+/* Divider */
+footer hr {
+  border-color: #333;
+  margin: 25px 0;
+}
+
+/* Bottom text */
+footer small {
+  color: #999;
+  letter-spacing: 0.4px;
+}
+
+/* Theme Toggle Button */
+#themeToggle {
+  border-radius: 30px;
+  padding: 5px 14px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+#themeToggle:hover {
+  background-color: #ffc107;
+  color: #000;
+  box-shadow: 0 0 10px rgba(255,193,7,0.6);
+}
+
+/* Footer hover card effect */
+footer .col-md-4 {
+  transition: transform 0.3s ease;
+}
+
+footer .col-md-4:hover {
+  transform: translateY(-6px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  footer {
+    text-align: center;
+  }
+
+  footer .col-md-4 {
+    margin-bottom: 25px;
+  }
+}
+
+
+/* =========================
+   FOOTER PARTICLES EFFECT
+========================= */
+
+footer {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Particles container */
+.footer-particles {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Particle dots */
+.footer-particles span {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(255, 193, 7, 0.4);
+  border-radius: 50%;
+  animation: floatUp linear infinite;
+}
+
+/* Floating animation */
+@keyframes floatUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(-120px);
+    opacity: 1;
+  }
+}
+
+/* Keep footer content above particles */
+footer .container {
+  position: relative;
+  z-index: 2;
+}
+
+
+/* =========================
+   FOOTER STARS PARTICLES
+========================= */
+
+footer {
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-particles {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* STAR DOTS */
+.footer-particles span {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: rgba(255, 193, 7, 0.8);
+  border-radius: 50%;
+  box-shadow: 0 0 6px rgba(255, 193, 7, 0.9);
+  animation: starFloat linear infinite;
+}
+
+/* Animation */
+@keyframes starFloat {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(-150px);
+    opacity: 1;
+  }
+}
+
+/* Footer content above stars */
+footer .container {
+  position: relative;
+  z-index: 2;
+}
+
+

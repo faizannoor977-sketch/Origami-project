@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>World of Origami</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+         crossorigin="anonymous"></script>
+      <link rel="stylesheet" href="all-css/style.css">
+   </head>
+   <body>
+      <!-- ⭐ particles yahan -->
+      <div class="hero-particles"></div>
+      <div class="hero-content">
+         <!-- tumhara heading / text -->
+         <header>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+               <div class="container">
+                  <a class="navbar-brand" href="index.html"><img src="images/logo-img/logo-3.png" alt="logo-2" width="30"
+                     height="30" class="d-inline-block align-text-top">
+                  ORIGAMI</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                     aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <!-- Nav Links -->
+                  <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                     <ul class="navbar-nav">
+                        <li class="nav-item">
+                           <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                           <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                           <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                           <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                           <div class="dropdown">
+                              <button class="btn btn-warning dropdown-toggle" type="button" id="dropdownMenuButton1"
+                                 data-bs-toggle="dropdown" aria-expanded="false">
+                              Categories
+                              </button>
+                              <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                 <li><a class="dropdown-item category" data-category="crane" href="../origami/10-categries/Animals.html">Origami Animals</a></li>
+                                 <li><a class="dropdown-item category" data-category="frog" href="../origami/10-categries/birds.html">Origami Birds</a></li>
+                                 <li><a class="dropdown-item category" data-category="crane" href="../origami/10-categries/stars.html">Origami Stars</a></li>
+                                 <li><a class="dropdown-item category" data-category="frog" href="../origami/10-categries/heart.html">Origami Heart</a></li>
+                                 <li><a class="dropdown-item category" data-category="crane" href="../origami/10-categries/flowers.html">Origami Flowers</a></li>
+                                 <li><a class="dropdown-item category" data-category="crane" href="../origami/10-categries/boxes.html">Origami Boxes</a></li>
+                                 <li><a class="dropdown-item category" data-category="frog" href="../origami/10-categries/geomatric.html">Origami Geometric</a></li>
+                                 <li><a class="dropdown-item category" data-category="crane" href="../origami/10-categries/toys.html">Origami Toys</a></li>
+                                 <li><a class="dropdown-item category" data-category="frog" href="../origami/10-categries/nature.html">Origami Nature</a></li>
+                              </ul>
+                           </div>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </nav>
+         </header>
+      </div>
+      <!-- CAROUSEL STARTS HERE -->
+      <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+         <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+               aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+               aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+               aria-label="Slide 3"></button>
+         </div>
+         <div class="carousel-inner">
+            <!-- Slide 1 with Text -->
+            <div class="carousel-item active">
+               <img src="images/banner-img/origami-img.jpg" class="d-block w-100 banner" alt="banner-img" loading="lazy">
+               <div class="carousel-caption d-none d-md-block">
+                  <h2 class="text-warning">Welcome to World of Origami</h2>
+                  <p>Discover amazing paper folding designs and unleash your creativity!</p>
+               </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+               <img src="images/banner-img/origami-img2.jpg" class="d-block w-100 banner" alt="banner-img" loading="lazy">
+            </div>
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+               <img src="images/banner-img/origami-img6.jpg" class="d-block w-100 banner" alt="banner-img" loading="lazy">
+            </div>
+         </div>
+         <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+         <span class="visually-hidden">Previous</span>
+         </button>
+         <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+         <span class="carousel-control-next-icon" aria-hidden="true"></span>
+         <span class="visually-hidden">Next</span>
+         </button>
+      </div>
+      <br>
+      <main>
+         <div class="paragraph">
+            <h1>The Beautiful World of Origami</h1>
+            <p>
+               Origami is the traditional Japanese art of paper folding, transforming flat
+               sheets of paper into intricate sculptures and designs. Originating in Japan,
+               origami has become a popular pastime worldwide, celebrated for its blend of
+               creativity, precision, and cultural significance. From simple models like
+               cranes and boats to complex structures like dragons and flowers, origami
+               offers endless possibilities for artistic expression and skill development.
+            </p>
+         </div>
+      </main>
+      <!-- ================= CATEGORIES SECTION ================= -->
+      <section class="categories-section py-5">
+         <div class="container">
+            <div class="text-center mb-5">
+               <h2 class="fw-bold">Explore Categories</h2>
+               <p class="text-muted">Choose origami based on your level</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+               <!-- Kids -->
+               <div class="col-md-3">
+                  <div class="category-card kids">
+                     <div class="category-overlay">
+                        <h3>Origami for Kids</h3>
+                        <p>Simple, fun & colorful models</p>
+                        <a href="kids.html" class="btn btn-warning">Explore</a>
+                     </div>
+                  </div>
+               </div>
+               <!-- Adults -->
+               <div class="col-md-3">
+                  <div class="category-card adults">
+                     <div class="category-overlay">
+                        <h3>Origami for Adults</h3>
+                        <p>Advanced & detailed paper art</p>
+                        <a href="elder.html" class="btn btn-warning">Explore</a>
+                     </div>
+                  </div>
+               </div>
+               <!-- Video -->
+               <div class="col-md-3">
+                  <div class="category-card video">
+                     <div class="category-overlay">
+                        <h3>Origami Videos</h3>
+                        <p>Watch step-by-step tutorials</p>
+                        <a href="video.html" class="btn btn-warning">Explore</a>
+                     </div>
+                  </div>
+               </div>
+               <!-- Game -->
+               <div class="col-md-3">
+                  <div class="category-card game">
+                     <div class="category-overlay">
+                        <h3>Origami Guess Game</h3>
+                        <p>Test your skills with fun origami quiz!</p>
+                        <a href="game.html" class="btn btn-warning">Play Now</a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <br>
+      <!-- CARDS group with modal buttons -->
+      <!-- cards start here -->
+      <section>
+         <div class="container">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+               <!-- CARD 1 -->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/product-img/origami-img.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Crane</h5>
+                        <p class="card-text">A symbol of peace and hope.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Crane" data-img="images/product-img/origami-img.jpg" data-desc="📜 Information
+                           Origami is the Japanese art of paper folding, done without cutting or glue.
+                           The crane is a symbol of peace, hope, happiness, and long life in Japanese culture.
+                           There is a belief that if a person makes 1,000 origami cranes, their wish will come true.
+                           Origami cranes are often seen at the Hiroshima Peace Memorial as a symbol of peace.">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 2 -->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/product-img/origami-img2.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Flowers</h5>
+                        <p class="card-text">Fun and interactive model.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Flowers" data-img="images/product-img/origami-img2.jpg" data-desc="An origami flower is a decorative paper flower made using the Japanese art of paper folding. Origami flowers are popular for decoration, gifts, and learning creative skills.Origami is the traditional Japanese art of folding paper.
+                           It uses one sheet of paper and usually does not involve cutting or glue.">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 3 -->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/product-img/origami-img3.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Butterfly</h5>
+                        <p class="card-text">Beautiful paper art.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Butterfly" data-img="images/product-img/origami-img3.jpg" data-desc="The butterfly symbolizes beauty, change, freedom, and new beginnings.
+                           Origami butterflies are often used for decorations, wall art, greeting cards, and school projects.
+                           They look best when made with bright or patterned paper.">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 4 -->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/product-img/origami-img4.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Rabbit</h5>
+                        <p class="card-text">Beautiful paper art.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Rabbit" data-img="images/product-img/origami-img4.jpg" data-desc="An origami rabbit is a cute paper model made using the Japanese art of paper folding. It is popular among children and beginners.Improves concentration and patience
+                           Develops hand–eye coordination
+                           Encourages creativity and imagination
+                           Fun and relaxing activity for kids and adults">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 5 -->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/product-img/origami-img5.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Rabbit</h5>
+                        <p class="card-text">Beautiful paper art.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Plane" data-img="images/product-img/origami-img5.jpg" data-desc="An origami plane is a paper model made using the Japanese art of paper folding. It is popular among children and beginners.Improves concentration and patience
+                           Develops hand–eye coordination
+                           Encourages creativity and imagination
+                           Fun and relaxing activity for kids and adults">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 6 -->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/ori images/ori-umbrella.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Umbrella</h5>
+                        <p class="card-text">Beautiful paper art.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Umbrella" data-img="images/ori images/ori-umbrella.jpg" data-desc="The umbrella symbolizes protection, shelter, and care.
+                           Origami umbrellas are used for decorations, school projects, greeting cards, and art displays.
+                           They look beautiful when made with bright or patterned paper.">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 7 -->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/ori images/ori-turtle.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Turtle</h5>
+                        <p class="card-text">Beautiful paper art.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Turtle" data-img="images/ori images/ori-turtle.jpg" data-desc="The turtle symbolizes long life, patience, wisdom, and protection in many cultures.
+                           Origami turtles are often used for school projects, decorations, and learning activities.
+                           The shell and small legs make the turtle fun and interesting to create.">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 8-->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/ori images/ori-star.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Star</h5>
+                        <p class="card-text">Beautiful paper art.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Star" data-img="images/ori images/ori-star.jpg" data-desc="The star symbolizes hope, light, guidance, and dreams.
+                           Origami stars are used for decorations, festivals, greeting cards, Christmas décor, and school projects.
+                           They look attractive when made with bright, shiny, or colorful paper.">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 9 -->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/ori images/ori-jellyfish.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Jelly Fish</h5>
+                        <p class="card-text">Beautiful paper art.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Jelly Fish" data-img="images/ori images/ori-jellyfish.jpg" data-desc="The jellyfish symbolizes calmness, flow, and mystery.
+                           Origami jellyfish are often used for underwater-themed decorations, school projects, and art displays.
+                           Light-colored or transparent-looking paper makes the jellyfish look more realistic.">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 10 -->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/ori images/ori-cat.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Cat </h5>
+                        <p class="card-text">Beautiful paper art.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Cat" data-img="images/ori images/ori-cat.jpg" data-desc="The cat symbolizes independence, curiosity, protection, and agility in many cultures.
+                           Origami cats are used for decorations, school projects, greeting cards, and crafts.
+                           Designs range from simple flat cats to 3D sitting or playful cats.">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 11 -->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/ori images/ori-camera.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Camera</h5>
+                        <p class="card-text">Beautiful paper art.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Camera" data-img="images/ori images/ori-camera.jpg" data-desc="Represents photography, creativity, and capturing memories.
+                           Origami cameras are used for decorations, gifts, scrapbooks, and art displays.
+                           Designs can range from simple flat cameras to 3D models with lens details">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 12 -->
+               <div class="col search-card">
+                  <div class="card h-100">
+                     <img src="images/product-img/origami-img15.jpg" class="card-img-top product" alt="">
+                     <div class="card-body">
+                        <h5 class="card-title">Origami Heart</h5>
+                        <p class="card-text">Beautiful paper art.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#origamiModal"
+                           data-title="Origami Heart" data-img="images/product-img/origami-img15.jpg" data-desc="The heart symbolizes love, affection, friendship, and care.
+                           Origami hearts are used for gifts, greeting cards, decorations, or personal notes.
+                           They can be made flat or slightly 3D for added effect.">
+                        Learn More
+                        </button>
+                     </div>
+                  </div>
+               </div>
+               <!-- NO RESULT MESSAGE (CARDS AREA) -->
+               <div id="noResult" class="row justify-content-center my-5" style="display:none;">
+                  <div class="col-md-6">
+                     <div class="card text-center shadow-lg border-0">
+                        <div class="card-body py-5">
+                           <div style="font-size:48px;">🔍</div>
+                           <h4 class="mt-3 fw-bold">No Origami Found</h4>
+                           <p class="text-muted">
+                              Try searching with another name like <b>crane</b>, <b>star</b>, or <b>heart</b>.
+                           </p>
+                           <button id="clearSearch" class="btn btn-warning mt-2">
+                           Clear Search
+                           </button>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- NO RESULT end -->
+            </div>
+         </div>
+      </section>
+      <!-- footer ka code yahan shuru hota hai -->
+      <footer class="bg-dark text-light pt-5 pb-3 mt-5">
+         <div class="container">
+            <div class="row">
+               <!-- About + Follow Us (LEFT SIDE) -->
+               <div class="col-md-4 col-sm-12 mb-4">
+                  <h5 class="text-warning">World of Origami</h5>
+                  <p>
+                     Discover the beautiful art of origami. Learn, create and explore
+                     amazing paper folding designs from around the world.
+                  </p>
+                  <!-- Follow Us (LEFT) -->
+                  <h6 class="text-warning mt-3 mb-2">Follow Us</h6>
+                  <div class="social-icons">
+                     <a href="https://www.facebook.com" target="_blank">
+                     <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"
+                        class="social-img">
+                     </a>
+                     <a href="https://www.instagram.com" target="_blank">
+                     <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
+                        class="social-img">
+                     </a>
+                     <a href="https://www.youtube.com" target="_blank">
+                     <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg"
+                        class="social-img youtube-img">
+                     </a>
+                     <a href="https://twitter.com" target="_blank">
+                     <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg"
+                        class="social-img">
+                     </a>
+                  </div>
+               </div>
+               <!-- Quick Links (CENTER) -->
+               <div class="col-md-4 col-sm-12 mb-4">
+                  <h5 class="text-warning">Quick Links</h5>
+                  <ul class="list-unstyled">
+                     <li><a href="home.html" class="footer-link">Home</a></li>
+                     <li><a href="about.html" class="footer-link">About</a></li>
+                     <li><a href="contact.html" class="footer-link">Contact</a></li>
+                     <li><a href="gallery.html" class="footer-link">Gallery</a></li>
+                  </ul>
+               </div>
+               <!-- Contact + Search (RIGHT) -->
+               <div class="col-md-4 col-sm-12 mb-4">
+                  <h5 class="text-warning">Contact Us</h5>
+                  <p class="mb-1">Email: eproject908@gmail.com</p>
+                  <p class="mb-1">Phone: +92 131238090</p>
+                  <p class="mb-3">Location: Pakistan</p>
+                  <!-- Footer Search -->
+                  <h5 style="color:  #ffc107;">Search Origami</h5>
+                  <div class="footer-search">
+                     <div class="input-group input-group-sm">
+                        <input
+                           type="text"
+                           id="searchInput"
+                           class="form-control"
+                           placeholder="Search origami..."
+                           >
+                        <button class="btn btn-warning" type="button" id="searchBtn">
+                        🔍
+                        </button>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <hr class="border-secondary my-3">
+            <!-- Copyright -->
+            <div class="text-center">
+               <div class="d-inline-flex align-items-center gap-2 flex-wrap justify-content-center">
+                  <p class="mb-0">
+                     © 2026 World of Origami | Designed by Huzaifa, Wasay, Faizan & Fareed
+                  </p>
+                  <button id="themeToggle" class="btn btn-outline-warning btn-sm ms-2">
+                  🌙
+                  </button>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!-- ================= SCRIPTS ================= -->
+      <button id="topBtn" class="btn btn-warning"
+         style="position:fixed; bottom:20px; right:20px; display:none; z-index:999;">
+      ↑
+      </button>
+      <!-- modal code yahan shuru hota hai js ka  -->
+      <div class="modal fade" id="origamiModal" tabindex="-1">
+         <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <h5 class="modal-title" id="modalTitle"></h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+               </div>
+               <div class="modal-body">
+                  <img id="modalImg" class="img-fluid mb-3" alt="">
+                  <p id="modalDesc"></p>
+               </div>
+               <div class="modal-footer">
+                  <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+               </div>
+            </div>
+         </div>
+      </div>
+      <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+      <script src="all-js/script.js"></script>
+   </body>
+</html>

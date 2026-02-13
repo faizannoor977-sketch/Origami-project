@@ -1,0 +1,151 @@
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-banner {
+    height: 220px;
+  }
+
+  .contact-banner h1 {
+    font-size: 2rem;
+  }
+
+  .contact-banner p {
+    font-size: 1rem;
+  }
+}
+
+
+
+
+/* ================= NAVBAR ================= */
+.navbar {
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.85) !important;
+}
+
+.navbar .nav-link {
+  position: relative;
+  color: #ddd !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  margin: 0 0.5rem;
+}
+
+.navbar .nav-link:hover {
+  color: #ffcc00 !important; /* Golden highlight */
+}
+
+.navbar .nav-link.active {
+  color: #ffc107 !important;
+}
+
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: #ffc107;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: #fff !important;
+}
+
+.navbar-toggler {
+  border-color: #fff;
+}
+
+.navbar-toggler-icon {
+  background-color: #fff;
+}
+
+/* Dropdown button in navbar */
+.navbar .dropdown-toggle {
+  background-color: #ffc107;
+  color: #000;
+  font-weight: bold;
+}
+
+.navbar .dropdown-toggle:hover {
+  background-color: #e6b800;
+}
+
+
+
+
+/* ================= FOOTER STYLES ================= */
+footer {
+  background: #111;
+  color: #fff;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+footer h5 {
+  color: #ffc107;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.footer-link {
+  color: #ccc;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.footer-link:hover {
+  color: #ffc107;
+}
+
+/* Contact info */
+footer p {
+  margin-bottom: 0.4rem;
+}
+
+/* Dark Mode Button */
+#themeToggle {
+  border: 1px solid #ffc107;
+  color: #ffc107;
+  background: transparent;
+  font-size: 0.85rem;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#themeToggle:hover {
+  background: #ffc107;
+  color: #000;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background: #121212;
+  color: #eaeaea;
+}
+
+body.dark-mode footer {
+  background: #000 !important;
+  color: #eaeaea;
+}
+
+body.dark-mode .footer-link {
+  color: #ccc;
+}
+
+body.dark-mode .footer-link:hover {
+  color: #ffc107;
+}

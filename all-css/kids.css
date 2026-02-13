@@ -1,0 +1,328 @@
+/* FOR KIDS PAGE */
+
+.kids-hero {
+  background: linear-gradient(to right, #ff9800, #ff5722);
+  padding: 80px 20px;
+}
+
+.kids-hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.kids-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.kids-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.kids-card:hover {
+  transform: translateY(-8px) scale(1.03);
+}
+
+.kids-card h5 {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #ff5722;
+}
+
+.kids-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+
+/* KIDS VIDEO SECTION */
+
+.kids-video {
+  background: linear-gradient(to right, #673ab7, #512da8);
+}
+
+.video-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.video-card iframe {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  border: none;
+}
+
+.video-card h6 {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #ff5722;
+}
+
+.video-card:hover {
+  transform: scale(1.05);
+}
+
+
+
+
+/* ===== KIDS + PROFESSIONAL NAVBAR ===== */
+
+.kidspro-navbar {
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.kidspro-navbar .navbar-brand {
+  font-size: 1.4rem;
+  color: #ff6f00;
+}
+
+.logo-circle {
+  background: #ff6f00;
+  color: #fff;
+  border-radius: 50%;
+  padding: 6px 10px;
+  font-size: 16px;
+}
+
+.kidspro-navbar .nav-link {
+  color: #333;
+  font-weight: 500;
+  margin: 0 8px;
+  position: relative;
+}
+
+.kidspro-navbar .nav-link.active,
+.kidspro-navbar .nav-link:hover {
+  color: #ff6f00;
+}
+
+/* ===== KIDS + PROFESSIONAL FOOTER ===== */
+/* FOOTER BASE */
+.kidspro-footer {
+  background: linear-gradient(135deg, #ffb703, #fb8500);
+  color: #fff;
+  padding: 60px 0 30px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* FOOTER HEADINGS */
+.kidspro-footer h5 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* FOOTER TEXT */
+.kidspro-footer p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #fff;
+}
+
+/* FOOTER LINKS */
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #023047;
+  padding-left: 6px;
+}
+
+/* ICONS */
+.footer-icons {
+  font-size: 26px;
+  letter-spacing: 8px;
+}
+
+/* DIVIDER */
+.kidspro-footer hr {
+  border-color: rgba(255, 255, 255, 0.4);
+  margin: 25px 0;
+}
+
+/* COPYRIGHT */
+.kidspro-footer .small {
+  font-size: 13px;
+  color: #fff;
+  opacity: 0.9;
+}
+
+/* MOBILE CENTER */
+@media (max-width: 768px) {
+  .kidspro-footer {
+    text-align: center;
+  }
+}
+
+
+/* DARK NAVBAR TOGGLER */
+
+.kidspro-navbar .navbar-toggler {
+  border: 2px solid #222;
+  background-color: #222;
+  padding: 6px 10px;
+}
+
+.kidspro-navbar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+
+
+
+/* CONFETTI STYLES */
+
+#confetti-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  opacity: 0.9;
+  animation: fall linear forwards;
+  border-radius: 50%;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-20px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(100vh) rotate(360deg);
+  }
+}
+
+
+
+
+/* KIDS CARD */
+.kids-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 15px;
+  text-align: center;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.kids-card:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* RESPONSIVE IMAGE */
+.kids-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;   /* image distort nahi hogi */
+  border-radius: 12px;
+}
+
+/* TEXT */
+.kids-card h5 {
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.kids-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* MOBILE FIX */
+@media (max-width: 576px) {
+  .kids-card img {
+    height: 180px;
+  }
+}
+
+
+/* =========================
+   FOOTER BALLOONS PARTICLES
+========================= */
+
+footer {
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-particles {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* BALLOON */
+.footer-particles span {
+  position: absolute;
+  width: 14px;
+  height: 18px;
+  background: red;
+  border-radius: 50% 50% 45% 45%;
+  animation: balloonFloat linear infinite;
+  opacity: 0.9;
+}
+
+/* Balloon string */
+.footer-particles span::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  width: 1px;
+  height: 10px;
+  background: rgba(255,255,255,0.6);
+  transform: translateX(-50%);
+}
+
+/* Float animation */
+@keyframes balloonFloat {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(-180px);
+    opacity: 1;
+  }
+}
+
+/* Footer content above balloons */
+footer .container {
+  position: relative;
+  z-index: 2;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World of Origami</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../origami/all-css/game.css">
+</head>
+<body>
+  
+
+<!-- ================= ORIGAMI GAME ================= -->
+<section class="container my-5 text-center">
+  <h2 class="fw-bold mb-4">🎮 Origami Guess Game</h2>
+
+  <div class="card p-4 shadow-lg">
+
+    <h4 id="gameScore">Score: 0</h4>
+    <h5 id="gameTimer">Time: 30s</h5>
+    <h5 id="gameLives">Lives: ❤️❤️❤️</h5>
+    <div class="progress mb-3">
+    <div id="timeBar" class="progress-bar bg-warning" style="width:100%"></div>
+    </div>
+
+    <h6 id="highScore">High Score: 0</h6>
+
+    <img id="gameImg" class="img-fluid my-3" style="max-height:250px; object-fit:contain;">
+
+    <div id="gameOptions" class="d-grid gap-2 col-md-6 mx-auto"></div>
+
+    <button id="startGame" class="btn btn-warning mt-3">
+      Start Game
+    </button>
+
+  </div>
+</section>
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="../origami/all-js/game.js"></script>
+</body>
+</html>    

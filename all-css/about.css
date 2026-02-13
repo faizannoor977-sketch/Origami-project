@@ -1,0 +1,352 @@
+.team-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  margin: auto;
+}
+
+/* Mobile ke liye thori choti image */
+@media (max-width: 576px) {
+  .team-img {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+/* ===== DARK MODE TEAM SECTION ===== */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+body.dark-mode .text-muted {
+  color: #b0b0b0 !important;
+}
+
+body.dark-mode .text-warning {
+  color: #ffc107 !important;
+}
+
+body.dark-mode .team-img {
+  border: 3px solid #ffc107;
+}
+
+
+/* ===== TEAM IMAGE WITH RING ===== */
+.team-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #ffc107;   /* ring color */
+  padding: 4px;               /* ring gap */
+  background-color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+/* Hover pe halka glow */
+.card:hover .team-img {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(255, 193, 7, 0.6);
+}
+
+/* Mobile ke liye thora chota */
+@media (max-width: 576px) {
+  .team-img {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+
+/* ===== TEAM CARD HOVER EFFECT ===== */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== TEAM IMAGE HOVER ===== */
+.team-img {
+  transition: transform 0.3s ease;
+}
+
+.card:hover .team-img {
+  transform: scale(1.08);
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+
+
+/* ================= NAVBAR STYLING ================= */
+.navbar {
+  padding: 1rem 2rem;
+  transition: all 0.3s ease;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.navbar .navbar-brand img {
+  margin-right: 8px;
+}
+
+.navbar .nav-link {
+  margin: 0 0.5rem;
+  font-weight: 500;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #ffc107; /* Bootstrap warning color */
+}
+
+.navbar .dropdown-menu {
+  background-color:black; /* Dark background for dropdown */
+  border-radius: 0.5rem;
+  border: none;
+  min-width: 200px;
+}
+
+.navbar .dropdown-item {
+  color: #fff;
+  transition: background 0.3s, color 0.3s;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: #ffc107;
+  color: #343a40;
+}
+
+.navbar .btn-warning {
+  font-weight: 500;
+  border-radius: 0.5rem;
+  transition: all 0.3s;
+}
+
+.navbar .btn-warning:hover {
+  background-color: #e0a800;
+  color: #fff;
+}
+
+/* Navbar shadow on scroll */
+.navbar.scrolled {
+  background-color: #212529 !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* ================= FOOTER STYLING ================= */
+footer {
+  padding: 2rem 1rem;
+  background-color: #212529;
+  color: #ddd;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #ffc107;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+footer hr {
+  border-top: 1px solid #444;
+}
+
+footer .btn-outline-warning {
+  color: #ffc107;
+  border-color: #ffc107;
+  transition: all 0.3s;
+}
+
+footer .btn-outline-warning:hover {
+  color: #212529;
+  background-color: #ffc107;
+  border-color: #ffc107;
+}
+
+footer .text-muted {
+  color: #aaa !important;
+}
+
+/* ================= RESPONSIVE FIXES ================= */
+@media (max-width: 768px) {
+  .navbar .nav-link {
+    margin: 0.5rem 0;
+  }
+
+  footer .text-md-end {
+    text-align: center !important;
+    margin-top: 1rem;
+  }
+}
+
+
+/* ================= THEME-CONSISTENT ANCHOR TAGS ================= */
+a {
+  color: #ffc107; /* Origami yellow accent */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.2s;
+}
+
+a:hover {
+  color: yellow; /* White on hover */
+  text-decoration: none; /* Keep clean look */
+  transform: scale(1.05); /* Slight zoom for subtle effect */
+}
+
+a:active {
+  color: #e0a800; /* Darker yellow when clicked */
+  transform: scale(0.98); /* Tiny press effect */
+}
+
+a:visited {
+  color: #f0c040; /* Lighter yellow for visited links */
+}
+
+a {
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+a:focus {
+  outline: none;
+  border-bottom: 2px solid #d4af37;
+}
+a:hover {
+  border-bottom: 2px solid #ffc107;
+}
+
+
+
+
+
+
+/* =========================
+   GLOBAL SMOOTH FEEL
+========================= */
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  animation: fadeBody 0.6s ease;
+}
+
+@keyframes fadeBody {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+/* =========================
+   SOFT SECTION FADE (clean)
+========================= */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.8s ease;
+}
+
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* =========================
+   PREMIUM CARD STYLE
+========================= */
+.card {
+  border: none;
+  border-radius: 14px;
+  transition: 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+
+/* =========================
+   TEAM IMAGE ZOOM
+========================= */
+.team-img {
+  transition: 0.35s ease;
+}
+
+.card:hover .team-img {
+  transform: scale(1.07);
+}
+
+
+/* =========================
+   HERO IMAGE SOFT ZOOM
+========================= */
+.hero-img {
+  transition: 0.8s ease;
+}
+
+.hero-img:hover {
+  transform: scale(1.03);
+}
+
+
+/* =========================
+   GLASS NAVBAR (clean)
+========================= */
+.navbar {
+  backdrop-filter: blur(8px);
+  background: rgba(33,37,41,0.9) !important;
+  transition: 0.3s;
+}
+
+.navbar.scrolled {
+  box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+}
+
+
+/* =========================
+   BUTTON CLEAN HOVER
+========================= */
+.btn {
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+
+/* =========================
+   DARK MODE SMOOTH
+========================= */
+body,
+.card,
+.navbar,
+footer {
+  transition: background 0.4s ease, color 0.4s ease;
+}
